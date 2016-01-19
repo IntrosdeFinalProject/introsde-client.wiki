@@ -46,6 +46,7 @@ There are 5 layers of the architecture + console user interface:
 
 **Process Centric Service:** RESTful web service. This service serves all requests coming directly from a user (from application interface). This is the gateway to all other modules/services in an application context. This layer is doing nothing but redirecting a request to a proper underlying service or a set of services. This is an orchestration layer of the application.
 
+![](https://github.com/IntrosdeFinalProject/introsde-client/blob/master/ApplicationArchitectureScheme.png)
 
 ## Technologies used in the project
 
