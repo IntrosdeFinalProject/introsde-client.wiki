@@ -62,3 +62,13 @@ There are 5 layers of the architecture + console user interface:
 
 * JSON format was used for RESTful services due to its readability and lightness. 
 
+
+## How can the application be improved?
+
+The current version of the application was made very simple in order to meet the set of requirements for the project (individual project work). However there are a lot of ways to improve the application, like:
+
+1) More advanced user interface: instead of console user interface a web application or a mobile application can be developed to provide better user experience. Or Telegram/ Slack bots can be used to provide better interaction experience between the user and application. 
+
+2) More external APIs in use: more various external APIs can be used in the application to inform the user, for instance a service that will crawl the web and broadcast news and articles about health issues, healthy nutrition and sports activities. Applications that gather sports data from smart wearable devices (like fitness bracelets) or application that register physical activity data can be also useful and can be used as an external database for application. It will provide more automatic data insertion, so the user will not have to insert the data by himself like it is in console application at the current version.
+
+3) Usage of notification services: email service or sms service APIs can be used in order to notify the user about the goals or recommend some other health related activities.
