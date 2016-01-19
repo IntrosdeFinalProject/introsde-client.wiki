@@ -47,4 +47,18 @@ There are 5 layers of the architecture + console user interface:
 **Process Centric Service:** RESTful web service. This service serves all requests coming directly from a user (from application interface). This is the gateway to all other modules/services in an application context. This layer is doing nothing but redirecting a request to a proper underlying service or a set of services. This is an orchestration layer of the application.
 
 
+## Technologies used in the project
+
+
+* IntelliJ IDEA 15: the application was developed in Java using IntelliJ IDEA 15.
+
+* Database SQLite was used to store data at the local database level.
+
+* GitHub was used a a code hosting, for this project the separate organisation was created and can be reached by this link https://github.com/IntrosdeFinalProject 
+
+* Heroku: all five layers (services) of the application are deployed on Heroku which is a PAAS product. Free account has been used. 
+
+* Wiki page was used to describe the APIs documentation.
+
+* JSON format was used for RESTful services due to its readability and lightness. 
 
