@@ -53,7 +53,7 @@ There are 5 layers of the architecture + console user interface:
 
 * The application was developed in Java.
 
-* IntelliJ IDEA 15: the application was developed in IntelliJ IDEA 15.
+* IntelliJ IDEA 15 was used as an IDE for the project.
 
 * Database SQLite was used to store data at the local database level.
 
