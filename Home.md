@@ -65,6 +65,10 @@ There are 5 layers of the architecture + console user interface:
 
 * JSON format was used for RESTful services due to its readability and lightness. 
 
+* Apache Ant was used to build the Java application.
+
+* Apache Ivy - dependency manager
+
 
 ## How can the application be improved?
 
