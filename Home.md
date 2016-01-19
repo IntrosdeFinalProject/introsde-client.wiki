@@ -3,7 +3,7 @@
 ### Welcome to LIFECOACH APP!
 
 * This simple console application is dedicated to one individual user will help you to control your everyday physical activity and hydration (number of steps and number of litres of water that you have drunk). 
-Measure the number of steps per day and how many litres of water you drink and see if it is enough for balanced healthy life. 
+Measure and input the number of steps per day and how many litres of water you drink and see if it is enough for balanced healthy life. 
 * It is recommended to make at least 3000 steps every day and to drink at least 3 litres of water. These goals are defined by us by default. But you are welcome to change the goals according to your wish.
 * Reach your goals and receive a nice motivational picture related to sports from Instagram API. If you don't reach the goal we will send you motivational quote that will help you not to give up on the way to healthier lifestyle.
 
